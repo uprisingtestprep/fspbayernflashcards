@@ -1,0 +1,2502 @@
+[
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was ist eine offene Frage?",
+  "back": "Eine Frage mit Fragewort, die eine freie Antwort verlangt, zum Beispiel: Wie geht es Ihnen?"
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was ist eine geschlossene Frage?",
+  "back": "Eine Frage, die mit Ja oder Nein oder einer kurzen Angabe beantwortet wird, zum Beispiel: Haben Sie Schmerzen?"
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was bedeutet Anamnese?",
+  "back": "Die Erhebung der Krankengeschichte und Lebensumstände durch Befragung des Patienten."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was ist eine Fremdanamnese?",
+  "back": "Die Befragung von Angehörigen oder anderen Personen, wenn der Patient selbst nicht auskunftsfähig ist."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Wofür steht ATL?",
+  "back": "Aktivitäten des täglichen Lebens, zum Beispiel Essen und Trinken, Ausscheiden, Sich bewegen, Schlafen."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Wofür steht AZ?",
+  "back": "Allgemeinzustand des Patienten, zum Beispiel gut, reduziert oder stark reduziert."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Wofür steht EZ?",
+  "back": "Ernährungszustand, zum Beispiel normal, adipös oder kachektisch."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was bedeutet V. a.?",
+  "back": "Verdacht auf, die Diagnose ist noch nicht gesichert."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was bedeutet Z. n.?",
+  "back": "Zustand nach, zum Beispiel Z. n. Appendektomie: Der Blinddarm wurde früher entfernt."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Nennen Sie die sechs Schritte des Pflegeprozesses.",
+  "back": "Informationssammlung, Probleme und Ressourcen erkennen, Ziele festlegen, Maßnahmen planen, durchführen, Wirkung beurteilen."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was ist eine Ressource in der Pflege?",
+  "back": "Eine Fähigkeit oder Unterstützung, die der Patient hat und die die Pflege nutzen kann."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Wie begrüßt man einen erwachsenen Patienten höflich?",
+  "back": "Mit Sie, Nachname und Vorstellung mit Namen und Funktion, zum Beispiel: Guten Tag, Herr Berger, ich bin Pflegekraft Roth."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was bedeutet aktives Zuhören?",
+  "back": "Aufmerksam zuhören, nachfragen und das Gehörte zusammenfassen, um Missverständnisse zu vermeiden."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Warum werden Name und Geburtsdatum vom Patienten selbst genannt?",
+  "back": "So lassen sich Verwechslungen vermeiden, weil Suggestivfragen leicht mit Ja beantwortet werden."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was heißt Medikamentenanamnese?",
+  "back": "Die Erfassung von Name, Dosis, Einnahmezeit und Grund aller Medikamente, auch rezeptfreier und pflanzlicher."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was ist Orientierung in Zeit, Ort und Person?",
+  "back": "Der Patient weiß, welcher Tag es ist, wo er sich befindet und wer er ist."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was ist die NRS?",
+  "back": "Die numerische Ratingskala zur Schmerzangabe von 0 (kein Schmerz) bis 10 (stärkster vorstellbarer Schmerz)."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was bedeutet BZ?",
+  "back": "Blutzucker, gemessen in mg/dl oder mmol/l."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was ist ein Hilfsmittel in der Mobilität?",
+  "back": "Ein Gegenstand wie Rollator, Gehstock oder Rollstuhl, der das Gehen oder Fortbewegen unterstützt."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Warum fragt man nach Einwilligung zur Auskunft an Angehörige?",
+  "back": "Informationen unterliegen der Schweigepflicht und dürfen nur mit Einwilligung des Patienten weitergegeben werden."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was bedeutet Kontaktperson?",
+  "back": "Eine vom Patienten benannte Person, die bei Bedarf informiert wird."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was ist ein Beispiel für eine Suggestivfrage?",
+  "back": "Sie sind doch Herr Weiß, oder? Die Frage legt die Antwort nahe und ist unsicher."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was bedeutet Pflegeanamnese?",
+  "back": "Die Erfassung von Selbstständigkeit, Gewohnheiten, Hilfsmitteln und Biografie als Grundlage der Pflegeplanung."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was gehört zur Sturzanamnese?",
+  "back": "Frühere Stürze, Umstände, Verletzungen, Gehhilfen und Medikamente mit Sturzrisiko."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was ist die Biografie in der Pflege?",
+  "back": "Die Lebensgeschichte des Patienten mit Beruf, Familie und Gewohnheiten, die die individuelle Pflege prägt."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Wie bittet man höflich?",
+  "back": "Mit Konjunktiv II und bitte, zum Beispiel: Könnten Sie bitte den Ärmel hochziehen?"
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was bedeutet Rückversicherung im Gespräch?",
+  "back": "Nachfragen, ob man den Patienten richtig verstanden hat, zum Beispiel: Habe ich Sie richtig verstanden?"
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was bedeutet Vorerkrankung?",
+  "back": "Eine früher aufgetretene oder bereits bestehende Krankheit, die für die jetzige Behandlung wichtig ist."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was ist ein Aufnahmegrund?",
+  "back": "Der Anlass, weshalb der Patient in die Einrichtung kommt, zum Beispiel Bauchschmerzen oder eine geplante Operation."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Wie dokumentiert man eine Allergie richtig?",
+  "back": "Mit Auslöser, Reaktion und Quelle der Angabe, zum Beispiel: Penicillin, Hautausschlag, laut Patientin."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was heißt einwilligungsunfähig?",
+  "back": "Der Patient kann die Bedeutung einer Maßnahme nicht erfassen und deshalb nicht selbst wirksam zustimmen."
+ },
+ {
+  "domain": "aufnahme_anamnese",
+  "front": "Was ist ein Bevollmächtigter?",
+  "back": "Eine Person, die der Patient per Vorsorgevollmacht bestimmt hat, in seinem Namen zu entscheiden."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Was bedeutet NRS bei der Schmerzerfassung?",
+  "back": "Numerische Ratingskala: Der Patient bewertet seinen Schmerz von 0 (kein Schmerz) bis 10 (stärkster vorstellbarer Schmerz)."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Was ist ein Begleitsymptom?",
+  "back": "Eine Beschwerde, die zusammen mit dem Hauptsymptom auftritt, zum Beispiel Übelkeit bei Kopfschmerzen."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Dyspnoe",
+  "back": "Atemnot."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Dysphagie",
+  "back": "Schluckstörung."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Dysurie",
+  "back": "Schmerzhaftes Wasserlassen."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Nykturie",
+  "back": "Vermehrtes nächtliches Wasserlassen."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Obstipation",
+  "back": "Verstopfung, also seltene oder erschwerte Stuhlentleerung."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Diarrhö",
+  "back": "Durchfall: häufige, weiche oder flüssige Stühle."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Hämoptyse",
+  "back": "Bluthusten: Blut wird aus den Atemwegen abgehustet."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Hämaturie",
+  "back": "Blut im Urin."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Parästhesie",
+  "back": "Missempfindung wie Kribbeln oder Taubheit ohne äußeren Reiz."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Palpitationen",
+  "back": "Wahrnehmung des eigenen Herzschlags, oft als Herzklopfen oder Herzrasen beschrieben."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Pruritus",
+  "back": "Juckreiz der Haut."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Ödem",
+  "back": "Schwellung durch Flüssigkeitsansammlung im Gewebe."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Was bedeutet „akut“?",
+  "back": "Plötzlich beginnend und meist zeitlich begrenzt."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Was bedeutet „chronisch“?",
+  "back": "Lange bestehend, meist länger als drei bis sechs Monate."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Was bedeutet „rezidivierend“?",
+  "back": "Wiederkehrend, zum Beispiel immer wieder auftretende Schmerzen."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Was heißt „ausstrahlend“ bei Schmerzen?",
+  "back": "Der Schmerz breitet sich vom Ursprungsort in andere Körperregionen aus, zum Beispiel vom Herzen in den linken Arm."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Nennen Sie vier Schmerzqualitäten.",
+  "back": "Stechend, brennend, dumpf, ziehend, drückend, krampfartig oder pochend."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Welche W-Fragen gehören zur Schmerzanamnese?",
+  "back": "Wo, seit wann, wie, wie stark, was verstärkt, was lindert und welche Begleitsymptome."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Was ist eine Kolik?",
+  "back": "Ein wellenartiger, krampfartiger Schmerz, zum Beispiel bei Gallen- oder Nierensteinen."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Was bedeutet VAS bei der Schmerzerfassung?",
+  "back": "Visuelle Analogskala: Der Patient zeigt auf einer Linie, wie stark der Schmerz ist."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Was bedeutet Schmerzcharakter?",
+  "back": "Die Art des Schmerzes, zum Beispiel stechend, brennend, drückend oder dumpf."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Claudicatio intermittens",
+  "back": "Belastungsabhängige Beinschmerzen bei arterieller Durchblutungsstörung, die in Ruhe nachlassen (Schaufensterkrankheit)."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Ischämie",
+  "back": "Minderdurchblutung eines Gewebes, die zu Sauerstoffmangel führt."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Welche Körpertemperatur gilt als Fieber?",
+  "back": "Ab etwa 38,0 °C spricht man von Fieber, 37,5 bis 37,9 °C gilt als erhöhte Temperatur."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Meteorismus",
+  "back": "Aufgeblähter Bauch durch vermehrte Darmgase."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Sodbrennen",
+  "back": "Brennendes Gefühl hinter dem Brustbein durch aufsteigende Magensäure."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Wie fragen Sie höflich nach dem Schmerzort?",
+  "back": "Zum Beispiel: „Können Sie mir bitte zeigen, wo es wehtut?“."
+ },
+ {
+  "domain": "beschwerden_schmerz",
+  "front": "Wie dokumentieren Sie eine Patientenaussage sachlich?",
+  "back": "Mit Formulierungen wie „Patient gibt an“ oder „klagt über“, ohne Wertung oder Vermutung."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Wofür steht Teach-back?",
+  "back": "Der Patient erklärt in eigenen Worten, was er verstanden hat, damit die Fachkraft prüfen kann, ob ihre Erklärung angekommen ist."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Was ist der Unterschied zwischen offener und geschlossener Frage beim Verständnis-Check?",
+  "back": "Offene Fragen beginnen mit einem Fragewort (Wie, Was, Welche) und lassen Raum für eine Erklärung. Geschlossene Fragen werden mit Ja oder Nein beantwortet und zeigen wenig."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Was ist die Teach-back-Methode?",
+  "back": "Der Patient wiederholt das Erklärte mit eigenen Worten, damit man prüfen kann, ob er es verstanden hat."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Was bedeutet Einwilligung nach Aufklärung?",
+  "back": "Der Patient stimmt einer Maßnahme zu, nachdem er verständlich über Nutzen und Risiken informiert wurde."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Miktion",
+  "back": "Wasserlassen, die Entleerung der Harnblase."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Defäkation",
+  "back": "Stuhlgang, die Entleerung des Darms."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Inkontinenz",
+  "back": "Unfähigkeit, Urin oder Stuhl willentlich zu halten."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Nüchtern sein bedeutet",
+  "back": "Für eine bestimmte Zeit keine Nahrung aufnehmen; meist darf Wasser getrunken werden, wenn nichts anderes gesagt wurde."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Wie erklären Sie die MRT in einem Satz?",
+  "back": "Ein Verfahren, das mit Magnetfeld und Radiowellen Schnittbilder des Körpers erzeugt, ohne Röntgenstrahlen."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Was fragen Sie vor einer MRT besonders?",
+  "back": "Ob Herzschrittmacher, Metallimplantate, Granatsplitter oder Piercings vorhanden sind."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Was fragen Sie Frauen im gebärfähigen Alter vor Röntgen oder CT?",
+  "back": "Ob eine Schwangerschaft möglich oder bekannt ist."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Was bedeutet „bei Bedarf“ auf dem Medikamentenplan?",
+  "back": "Das Mittel wird bei Beschwerden gegeben, wenn es ärztlich angeordnet ist, nicht nach festem Zeitplan."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Was bedeutet die Dosierung 1-0-1?",
+  "back": "Morgens eine Tablette, mittags keine, abends eine Tablette."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Welcher Imperativ passt zu „sich hinlegen“ in der Sie-Form?",
+  "back": "Legen Sie sich bitte hin."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Konjunktiv II für höfliche Bitten: Beispiel",
+  "back": "Würden Sie bitte tief einatmen? Könnten Sie bitte den Ärmel hochschieben?"
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Welche Konjunktion nennt den Zweck einer Erklärung?",
+  "back": "Damit, zum Beispiel: Ich erkläre es Ihnen, damit Sie keine Angst haben."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Was heißt „sich schonen“?",
+  "back": "Sich ausruhen und den Körper nicht stark belasten."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Wie viele Minuten sind eine Viertelstunde, eine halbe Stunde und eine Dreiviertelstunde?",
+  "back": "15, 30 und 45 Minuten."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Wie spät ist „halb drei“?",
+  "back": "Halb drei bedeutet 2:30 Uhr, nachmittags 14:30 Uhr."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Wo hängt der Urinbeutel beim Dauerkatheter?",
+  "back": "Unterhalb des Blasenniveaus am Bett, ohne den Boden zu berühren."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Wie wechseln Sie Einstichstellen bei Insulin?",
+  "back": "Bei jeder Injektion eine andere Stelle wählen, damit sich kein verhärtetes Gewebe bildet."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Wie funktioniert Mittelstrahlurin?",
+  "back": "Erste Portion in die Toilette, mittlere Portion im Becher auffangen, Rest wieder in die Toilette."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Wie leiten Sie schwerhörige Patienten an?",
+  "back": "Deutlich und in normaler Lautstärke sprechen, Blickkontakt halten, Hintergrundgeräusche verringern."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Wie sprechen Sie mit Menschen mit Demenz?",
+  "back": "Kurze, einfache Sätze, ein Schritt nach dem anderen, ruhige Stimme, Respekt und Zeit."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Wer übersetzt bei der Aufklärung?",
+  "back": "Eine qualifizierte Sprachmittlung oder ein Dolmetscher, nicht minderjährige Angehörige."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Wann ist die Aufklärung rechtzeitig?",
+  "back": "Wenn der Patient die Entscheidung in Ruhe überlegen kann, also deutlich vor dem Eingriff."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Kann ein Patient die Einwilligung zurücknehmen?",
+  "back": "Ja, jederzeit und ohne Begründung, nach den Regeln zum Behandlungsvertrag im BGB."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Wer führt das ärztliche Aufklärungsgespräch?",
+  "back": "Eine Person mit der nötigen Ausbildung für den Eingriff, in der Regel die durchführende Ärztin oder der Arzt."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Wie bereiten Sie eine Darmspiegelung vor?",
+  "back": "Mit Abführlösung nach Anweisung und klaren Flüssigkeiten, damit der Darm sauber ist."
+ },
+ {
+  "domain": "aufklaerung_erklaeren",
+  "front": "Sturzvorsorge: Was sagen Sie dem Patienten?",
+  "back": "Klingeln, bevor Sie allein aufstehen, feste Schuhe tragen, bei Dunkelheit Licht einschalten."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Was ist eine Ich-Botschaft?",
+  "back": "Ein Satz, der das eigene Gefühl und den Anlass nennt, ohne dem anderen einen Vorwurf zu machen. Beispiel: „Ich mache mir Sorgen, weil Sie wenig essen.“"
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Aktives Zuhören: Was heißt Paraphrasieren?",
+  "back": "Das Gehörte in eigenen Worten wiedergeben, um zu zeigen, dass man zugehört hat, und um Missverständnisse zu klären."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Was bedeutet Deeskalation?",
+  "back": "Spannung und Konflikt in einer angespannten Situation verringern, zum Beispiel durch ruhige Stimme, Verständnis und ein Lösungsangebot."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Was ist Validation bei Demenz?",
+  "back": "Eine Haltung, die das Gefühl hinter der Aussage eines Menschen mit Demenz ernst nimmt, ohne zu korrigieren oder zu täuschen."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Was ist Deeskalation?",
+  "back": "Maßnahmen, mit denen ein Konflikt ruhig und ohne Gewalt entschärft wird, zum Beispiel ruhige Stimme und Abstand."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Was ist Paraphrasieren im Gespräch?",
+  "back": "Das Gesagte des Patienten mit eigenen Worten wiedergeben, um Verständnis zu zeigen und Missverständnisse zu klären."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Empathie, kurz erklärt",
+  "back": "Sich in die Gefühle eines anderen hineinversetzen und sie verstehen, ohne sie selbst zu übernehmen."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Wie spreche ich einen wütenden Patienten an?",
+  "back": "Ruhig, mit tiefer Stimme, auf Augenhöhe. Zuerst den Ärger anerkennen, dann Informationen oder eine Lösung anbieten."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Welche Warnzeichen kündigen Aggression an?",
+  "back": "Unruhe, Auf-und-ab-Gehen, lauter werdende Stimme, angespannte Muskeln, geballte Fäuste, starrer Blick."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Wie halte ich mich bei drohender Aggression sicher?",
+  "back": "Abstand halten, den Fluchtweg frei lassen, die Hände sichtbar halten, ruhig sprechen und früh Hilfe holen."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Wie setze ich eine Grenze respektvoll?",
+  "back": "Mit einer Ich-Aussage und einem Angebot: „Ich möchte Ihnen helfen, aber ich lasse mich nicht beschimpfen.“"
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Warum Floskeln wie „Das wird schon“ vermeiden?",
+  "back": "Sie nehmen die Sorge des Patienten nicht ernst. Besser: das Gefühl benennen und nachfragen."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Wie gehe ich mit Scham um?",
+  "back": "Intimsphäre schützen, Tür schließen, nur den nötigen Körperteil aufdecken, Schritte vorher ankündigen."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Wie fordere ich höflich zum Warten auf?",
+  "back": "Mit Konjunktiv II und „bitte“: „Könnten Sie bitte kurz warten? Ich bin gleich bei Ihnen.“"
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Wie reagiere ich, wenn ein Patient eine Maßnahme ablehnt?",
+  "back": "Gründe erfragen, die Entscheidung respektieren, die ärztliche Seite informieren und dokumentieren."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Was gilt bei Suizidäußerungen?",
+  "back": "Immer ernst nehmen, direkt nachfragen, den Patienten nicht allein lassen und sofort Team und Ärztin informieren."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Wie verhalte ich mich bei Trauer?",
+  "back": "Anteilnahme zeigen, zuhören oder da sein, kein vorschnelles Trösten und keine Floskeln."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Wie spreche ich mit einem schwerhörigen Patienten?",
+  "back": "Gesicht zuwenden, deutlich und langsam sprechen, nicht schreien, wichtige Punkte wiederholen."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Wie erkläre ich Fachwörter einfach?",
+  "back": "In einfachen Worten umschreiben und nachfragen, ob alles verstanden wurde. Beispiel: Karzinom, ein bösartiger Tumor."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Redewendung: „auf 180 sein“",
+  "back": "Sehr wütend sein. Verwandte Redewendung: „Da platzt mir der Kragen.“"
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Was bedeutet „aufgebracht“?",
+  "back": "Sehr erregt oder zornig."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Warum nicht „Opa“ oder „Oma“ sagen?",
+  "back": "Die Anrede ist respektlos und kindlich. In der Pflege gilt Anrede mit Nachnamen und Sie, wenn nichts anderes vereinbart ist."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Wie begegne ich Angst vor einer Spritze bei Kindern?",
+  "back": "Ehrlich erklären, zeigen was passiert, dem Kind eine Wahl oder Aufgabe geben, keine Lügen oder Drohungen."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Wie reagiere ich auf die Frage „Bin ich schwer krank?“",
+  "back": "Die Frage ernst nehmen, ehrlich bleiben und die Ärztin informieren, damit sie in Ruhe aufklärt."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Wie beende ich ein schwieriges Gespräch gut?",
+  "back": "Zusammenfassen, offene Fragen klären, Ruf- oder Klingelmöglichkeit zeigen und Wiederkommen vereinbaren."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Wie dokumentiere ich einen Aggressionsvorfall?",
+  "back": "Sachlich, ohne Wertung: was gesagt und getan wurde, wann, wer beteiligt war, welche Maßnahmen folgten."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Wie gehe ich mit kulturellen Wünschen um?",
+  "back": "Wünsche ernst nehmen, im Team absprechen und im Rahmen der Möglichkeiten erfüllen. Diskriminierung wird dagegen sachlich begrenzt."
+ },
+ {
+  "domain": "empathie_deeskalation",
+  "front": "Welche Körperhaltung wirkt deeskalierend?",
+  "back": "Seitlich versetzt stehen, Hände sichtbar, auf Augenhöhe, ruhige Bewegungen, genug Abstand."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Wann dürfen Angehörigen Auskünfte erteilt werden?",
+  "back": "Mit Einwilligung des Patienten oder bei gesetzlicher Vertretungsbefugnis."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was ist eine Vorsorgevollmacht?",
+  "back": "Eine Vollmacht, mit der eine Vertrauensperson im Namen des Patienten entscheidet, wenn dieser es nicht mehr selbst kann."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was ist eine Patientenverfügung?",
+  "back": "Eine schriftliche Erklärung, welche Behandlungen jemand für den Fall der Einwilligungsunfähigkeit wünscht oder ablehnt."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was bedeutet „mutmaßlicher Wille“?",
+  "back": "Der Wille, den der Patient nach seinen früheren Äußerungen und Werten vermutlich hätte."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was ist ein Pflegegrad?",
+  "back": "Eine Einstufung von 1 bis 5, die zeigt, wie viel Hilfe jemand im Alltag braucht; sie bestimmt Leistungen der Pflegeversicherung."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Wer erklärt Angehörigen die Diagnose?",
+  "back": "Der behandelnde Arzt, mit Einwilligung des Patienten."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was ist Entlassmanagement?",
+  "back": "Die Planung der Versorgung nach dem Krankenhausaufenthalt, zum Beispiel Hilfsmittel, Pflegedienst oder Reha."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was ist Überleitung?",
+  "back": "Die Weitergabe der Versorgung mit allen wichtigen Informationen an eine andere Einrichtung."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was ist aktives Zuhören?",
+  "back": "Aufmerksam zuhören, nachfragen und mit eigenen Worten wiedergeben, was man verstanden hat."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was bedeutet Validation bei Menschen mit Demenz?",
+  "back": "Die Gefühle des Betroffenen ernst nehmen und nicht korrigieren, um Sicherheit zu vermitteln."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was bedeutet Teach-back?",
+  "back": "Der Angehörige wiederholt mit eigenen Worten, was er verstanden hat, damit Missverständnisse auffallen."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was bedeutet „Sorgen ernst nehmen“?",
+  "back": "Gefühle anerkennen, zuhören und nachfragen, ohne zu beschwichtigen."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Wie bitten Sie höflich um Mithilfe?",
+  "back": "Mit dem Konjunktiv II, zum Beispiel „Könnten Sie bitte kurz draußen warten?“."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was tun Sie bei einem wütenden Angehörigen?",
+  "back": "Ruhig bleiben, zuhören, das Gefühl benennen und ein Gespräch an einem ruhigen Ort anbieten."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Darf man Einsicht in die Pflegedokumentation ohne Einwilligung geben?",
+  "back": "Nein, die Dokumentation unterliegt der Schweigepflicht und dem Datenschutz."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was ist ein Betreuer?",
+  "back": "Eine Person, die vom Betreuungsgericht eingesetzt wird, um bestimmte Angelegenheiten eines Erwachsenen zu regeln."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Welche Fachkraft berät zu Hilfsmitteln und Anträgen nach der Entlassung?",
+  "back": "Der Sozialdienst oder das Entlassmanagement."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Welche Stelle begutachtet den Pflegegrad?",
+  "back": "Der Medizinische Dienst (MD) der Krankenversicherung, bei Privatversicherten Medicproof."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was gehört in ein Beileidsgespräch?",
+  "back": "Ein ehrliches Beileid, Zeit zum Zuhören und ein Gesprächsangebot, ohne Floskeln."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Wie reagieren Sie auf „Hat er gelitten?“?",
+  "back": "Ehrlich und einfühlsam, ohne zu beschönigen und ohne zu verletzen."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Warum werden Besuchsregeln erklärt?",
+  "back": "Damit Ruhe, Hygiene und Schutz der Patienten gesichert sind und Angehörige wissen, was gilt."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was erklären Sie Angehörigen bei Isolation?",
+  "back": "Schutzkleidung, Händedesinfektion und den Grund der Maßnahme."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Dürfen Angehörige Patientendaten fotografieren?",
+  "back": "Nein, das verletzt den Datenschutz und die Rechte anderer Patienten."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was ist Pflegeberatung?",
+  "back": "Information und Unterstützung zu Pflege, Hilfsmitteln und Entlastung; die Entscheidung bleibt bei Patient und Angehörigen."
+ },
+ {
+  "domain": "angehoerige",
+  "front": "Was bedeutet „Angehörigenarbeit“?",
+  "back": "Die Einbeziehung, Anleitung und Unterstützung von Angehörigen in der Versorgung."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "SBAR",
+  "back": "Situation, Background (Hintergrund), Assessment (Einschätzung), Recommendation (Empfehlung): ein Schema für kurze, klare Informationsweitergabe."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Was heißt das I bei ISBAR?",
+  "back": "Identifikation: Sie nennen Ihren Namen, Ihre Funktion und den Patienten, über den Sie sprechen."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Was bedeutet Read-back?",
+  "back": "Der Empfänger wiederholt Anordnung oder Information laut, damit Hörfehler auffallen."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Z. n.",
+  "back": "Zustand nach: ein früherer Eingriff oder eine frühere Erkrankung, zum Beispiel Z. n. Appendektomie."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "V. a.",
+  "back": "Verdacht auf: die Diagnose ist noch nicht bestätigt."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "AZ und EZ",
+  "back": "AZ ist der Allgemeinzustand, EZ der Ernährungszustand eines Patienten."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Offene Aufgaben in der Übergabe",
+  "back": "Maßnahmen, die noch nicht erledigt sind, zum Beispiel eine Blutkontrolle oder ein Anruf."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Verlegung",
+  "back": "Wechsel des Patienten auf eine andere Station oder in eine andere Einrichtung bei weiterer stationärer Behandlung."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Entlassung",
+  "back": "Der Patient verlässt die Klinik nach Hause oder in eine andere Betreuung. Wichtige Informationen gehen an den Nachversorger."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Perfekt von aufstehen",
+  "back": "Er ist aufgestanden. Verben der Bewegung bilden das Perfekt mit sein."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Passiv im Bericht",
+  "back": "Bildung mit werden und Partizip II: Der Patient wurde gewaschen."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Bilanz berechnen",
+  "back": "Einfuhr minus Ausfuhr. Beispiel: 1500 ml minus 1800 ml ergibt minus 300 ml."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Infusionsgeschwindigkeit berechnen",
+  "back": "Menge in ml geteilt durch Zeit in Stunden. Beispiel: 500 ml in 4 Stunden ergeben 125 ml pro Stunde."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "GCS",
+  "back": "Glasgow Coma Scale: Punktwert von 3 bis 15 für Augenöffnen, Sprechen und Bewegen. 15 bedeutet voll wach."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Subfebril",
+  "back": "Leicht erhöhte Körpertemperatur von etwa 37,5 bis 38,0 Grad Celsius."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Bradykardie und Tachykardie",
+  "back": "Bradykardie: Puls unter 60 pro Minute. Tachykardie: Puls über 100 pro Minute."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Tachypnoe",
+  "back": "Beschleunigte Atmung, bei Erwachsenen mehr als etwa 20 Atemzüge pro Minute."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Was bedeutet SBAR?",
+  "back": "Strukturierte Übergabe: Situation, Background (Hintergrund), Assessment (Einschätzung), Recommendation (Empfehlung)."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Was heißt Stationsübergabe?",
+  "back": "Die Weitergabe der wichtigen Informationen über die Patienten beim Schichtwechsel."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "PVK",
+  "back": "Peripherer Venenverweilkatheter: kurzer Schlauch in einer Vene für Infusionen und Medikamente."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "DK",
+  "back": "Dauerkatheter: Schlauch, der Urin aus der Blase in einen Beutel ableitet."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "PEG",
+  "back": "Perkutane endoskopische Gastrostomie: Ernährungssonde durch die Bauchdecke in den Magen."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Redon-Drainage",
+  "back": "Schlauch mit Unterdruck, der nach Operationen Wundflüssigkeit und Blut ableitet."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Kontinenz",
+  "back": "Fähigkeit, Harn und Stuhl willentlich zurückzuhalten und zu entleeren."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Obstipation und Diarrhö",
+  "back": "Obstipation ist Verstopfung, Diarrhö ist Durchfall."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Nausea und Emesis",
+  "back": "Nausea heißt Übelkeit, Emesis heißt Erbrechen."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "DNR",
+  "back": "Do not resuscitate: bei Herz-Kreislauf-Stillstand keine Wiederbelebung, meist nach dem Willen des Patienten."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Orientierung",
+  "back": "Wissen über Zeit, Ort, Person und Situation. Fehlt es, spricht man von Desorientiertheit."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Dehydratation",
+  "back": "Flüssigkeitsmangel im Körper, besonders bei älteren Menschen gefährlich."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Dosierung 1-0-1",
+  "back": "Eine Einheit morgens, keine mittags, eine abends."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Bedarfsmedikation",
+  "back": "Ein Medikament, das nur bei Bedarf gegeben wird, zum Beispiel bei Schmerzen. Abkürzung: b. B."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Hauptdiagnose und Nebendiagnose",
+  "back": "Die Hauptdiagnose ist der Hauptgrund des Aufenthalts, Nebendiagnosen sind zusätzliche Erkrankungen."
+ },
+ {
+  "domain": "uebergabe_fachgespraech",
+  "front": "Bettlägerig",
+  "back": "Ein Mensch kann das Bett nicht oder nur kaum verlassen."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Wofür steht SBAR?",
+  "back": "Situation, Background (Hintergrund), Assessment (Einschätzung), Recommendation (Empfehlung)."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Was ist ein Read-back?",
+  "back": "Die Anordnung wird laut wiederholt und von der anordnenden Person bestätigt, bevor sie ausgeführt wird."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Anordnungsverantwortung",
+  "back": "Die ärztliche Verantwortung für die richtige Auswahl und Anordnung einer Maßnahme."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Durchführungsverantwortung",
+  "back": "Die Verantwortung der ausführenden Person für die fachgerechte Durchführung einer Maßnahme."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Was tun bei unklarer Anordnung?",
+  "back": "Nicht raten, sondern bei der anordnenden Person nachfragen, bis die Anordnung eindeutig ist."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Eskalation",
+  "back": "Meldung an die nächsthöhere Instanz, wenn der Zustand eines Patienten kritisch ist oder die erste Ansprechperson nicht reagiert."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Konsil",
+  "back": "Ärztliche Anforderung, dass eine Fachärztin oder ein Facharzt einen Patienten mit einer klaren Frage beurteilt."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Delegation",
+  "back": "Übertragung einer Aufgabe an eine andere Person, die dafür geeignet ist; die Fachkraft bleibt für Anleitung und Kontrolle verantwortlich."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "CIRS",
+  "back": "Critical Incident Reporting System: Meldesystem für Fehler und Beinahe-Fehler, um daraus zu lernen."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Beinahe-Fehler",
+  "back": "Ein Fehler, der entdeckt wurde, bevor er einen Patienten erreichen konnte."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Ich-Botschaft",
+  "back": "Eine Aussage über die eigene Beobachtung und Wirkung, zum Beispiel: Ich habe bemerkt, dass ... und wünsche mir ..."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Rücksprache halten",
+  "back": "Sich mit jemandem besprechen, um etwas zu klären oder abzustimmen."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "veranlassen",
+  "back": "In die Wege leiten oder anordnen, dass etwas geschieht."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Wie bestätigt man eine Zahl am Telefon sicher?",
+  "back": "Ziffern einzeln wiederholen und die Einheit nennen, zum Beispiel „eins, fünf Milligramm“."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Welche Präposition passt: bitten ___",
+  "back": "bitten um (etwas), zum Beispiel um eine Verordnung bitten."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Welche Präposition passt: sich erkundigen ___",
+  "back": "sich erkundigen nach, zum Beispiel nach dem Befund."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Welche Präposition passt: verweisen ___ (Person)",
+  "back": "verweisen an, zum Beispiel an die Ärztin verweisen."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Welche Meldung gehört zum Sturz?",
+  "back": "Zeitpunkt, Hergang, Verletzungen, Bewusstsein und Vitalwerte werden der Ärztin gemeldet."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Frühwarnscore (z. B. NEWS)",
+  "back": "Ein Punktesystem aus Vitalwerten, das eine Verschlechterung früh erkennt und Meldungen an Ärzte auslöst."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Teilbelastung 20 kg",
+  "back": "Das betroffene Bein darf höchstens mit 20 Kilogramm belastet werden."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Wann informiert man den Sozialdienst?",
+  "back": "Möglichst früh, damit Anschlussversorgung und Hilfsmittel vor der Entlassung organisiert sind."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Was gehört in eine Meldung an die Ärztin?",
+  "back": "Name und Station, Patient mit Geburtsdatum, Anlass, aktuelle Werte und die gewünschte Maßnahme."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Bedarfsanordnung",
+  "back": "Vorab ärztlich festgelegte Maßnahme oder Medikamentengabe, die bei bestimmten Beschwerden erfolgen darf."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Wer entscheidet über das Absetzen eines Medikaments?",
+  "back": "Die verordnende Ärztin oder der verordnende Arzt, nicht die Pflegekraft allein."
+ },
+ {
+  "domain": "team_arzt_kommunikation",
+  "front": "Wie priorisiert man bei zwei dringenden Aufgaben?",
+  "back": "Zuerst den lebensbedrohlichen Zustand versorgen, andere Aufgaben verschieben oder delegieren."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was bedeutet \"Z. n.\" in der Akte?",
+  "back": "Zustand nach, also ein früheres Ereignis oder eine frühere Operation, zum Beispiel Z. n. Appendektomie."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was bedeutet \"V. a.\" in der Akte?",
+  "back": "Verdacht auf. Die Diagnose ist noch nicht gesichert."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was heißt RR in der Pflegedokumentation?",
+  "back": "Blutdruck, benannt nach Riva-Rocci, angegeben in mmHg, zum Beispiel RR 125/80."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Wofür steht HF?",
+  "back": "Herzfrequenz, gemessen in Schlägen pro Minute. Normal sind in Ruhe etwa 60 bis 100."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Wofür steht SpO2?",
+  "back": "Die mit dem Pulsoxymeter gemessene periphere Sauerstoffsättigung in Prozent."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was bedeuten AZ und EZ?",
+  "back": "AZ ist der Allgemeinzustand, EZ der Ernährungszustand."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was heißt \"bds.\"?",
+  "back": "Beidseits, also auf beiden Körperseiten."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was heißt \"o. B.\"?",
+  "back": "Ohne Befund, also ohne auffällige Veränderung."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Welche sechs Schritte hat der Pflegeprozess nach Fiechter und Meier?",
+  "back": "Informationen sammeln, Probleme und Ressourcen erkennen, Ziele festlegen, Maßnahmen planen, durchführen, Wirkung beurteilen."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was ist eine Ressource im Pflegeprozess?",
+  "back": "Eine Fähigkeit oder Möglichkeit des Patienten, die genutzt werden kann, zum Beispiel kann das Gesicht selbst waschen."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Wie ist ein gutes Pflegeziel formuliert?",
+  "back": "Es beschreibt den Zustand des Patienten, ist messbar, realistisch und hat einen Termin."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Wie berichtigt man einen Fehler in der Papierakte?",
+  "back": "Einmal durchstreichen, sodass der Text lesbar bleibt, richtig eintragen, Datum und Handzeichen ergänzen."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Wie lange wird eine Patientenakte nach § 630f BGB in der Regel aufbewahrt?",
+  "back": "Zehn Jahre nach Abschluss der Behandlung."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Wann wird dokumentiert?",
+  "back": "Zeitnah nach der Maßnahme, nie im Voraus. Eine Eintragung im Voraus ist unzulässig."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was ist der Unterschied zwischen \"klagt über\" und \"wirkt\"?",
+  "back": "\"Klagt über\" gibt die Aussage des Patienten wieder, \"wirkt\" beschreibt den Eindruck der Pflegekraft. Beides wird getrennt."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was ist ein Beispiel für eine wertende Formulierung?",
+  "back": "\"Der Patient ist wieder unkooperativ.\" Sachlich wäre: \"Der Patient lehnt die Mobilisation ab.\""
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Wie dokumentiert man wörtliche Aussagen?",
+  "back": "In Anführungszeichen, zum Beispiel: Pat. äußert: \"Mir ist schwindelig.\""
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Wie dokumentiert man Zeiten in der Pflegeakte?",
+  "back": "Im 24-Stunden-Format, zum Beispiel 14:30 Uhr, mit Datum."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was sagt die Braden-Skala aus?",
+  "back": "Das Dekubitusrisiko. Je weniger Punkte, desto höher das Risiko."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Ab welchem Wert zeigt die Norton-Skala ein erhöhtes Dekubitusrisiko?",
+  "back": "Bei 14 Punkten oder weniger."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was gehört in ein Lagerungsprotokoll?",
+  "back": "Uhrzeit, Lagerung, Hautzustand und Handzeichen der durchführenden Person."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Welche Wundmerkmale werden dokumentiert?",
+  "back": "Lage, Größe in Zentimetern, Wundgrund, Wundrand, Exsudat, Geruch und Schmerzen."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was bedeutet \"serös\" bei Wundsekret?",
+  "back": "Dünnflüssig und klar bis gelblich."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was gehört in ein Sturzprotokoll?",
+  "back": "Zeitpunkt, Ort, Hergang, Verletzungen, Zeugen, Maßnahmen und informierte Personen."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Wie berechnet man die Flüssigkeitsbilanz?",
+  "back": "Einfuhr minus Ausfuhr, zum Beispiel 2.000 ml minus 1.200 ml gleich +800 ml."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was bedeutet subfebril?",
+  "back": "Körpertemperatur von etwa 37,5 bis 38,0 °C, erhöht, aber noch kein Fieber."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was gehört in einen Pflegebericht nach einem Sturz?",
+  "back": "Zeitpunkt, Hergang, Zustand des Patienten, eingeleitete Maßnahmen und die Information der Ärztin."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Wofür steht DK?",
+  "back": "Dauerkatheter, ein Blasenkatheter, der längere Zeit liegt."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was bedeuten i. v., s. c. und p. o.?",
+  "back": "Intravenös (in die Vene), subkutan (unter die Haut) und per os (über den Mund)."
+ },
+ {
+  "domain": "dokumentation_pflegebericht",
+  "front": "Was hat der Patient nach § 630g BGB?",
+  "back": "Ein Recht auf Einsicht in seine Patientenakte. Ausnahmen sind eng begrenzt."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was bedeutet \"Z. n.\" im Arztbrief?",
+  "back": "Zustand nach: ein abgeschlossenes Ereignis, zum Beispiel eine frühere Operation oder Erkrankung."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was bedeutet \"V. a.\" im Befund?",
+  "back": "Verdacht auf: Die Diagnose ist noch nicht gesichert und muss durch weitere Diagnostik geklärt werden."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was heißt \"DD\" im Arztbrief?",
+  "back": "Differenzialdiagnose: andere Erkrankungen, die dieselben Beschwerden erklären könnten."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was ist die Epikrise?",
+  "back": "Die zusammenfassende Beurteilung von Verlauf und Behandlung am Ende eines Arztbriefs."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Hauptdiagnose und Nebendiagnose: Was ist der Unterschied?",
+  "back": "Die Hauptdiagnose war der wesentliche Grund für den Aufenthalt. Nebendiagnosen sind Begleiterkrankungen."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was bedeutet \"o. B.\" in einem Befund?",
+  "back": "Ohne Befund: Bei der Untersuchung wurde nichts Auffälliges festgestellt."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was bedeutet \"V. a.\" im Arztbrief?",
+  "back": "Verdacht auf: Die Diagnose ist noch nicht bestätigt, zum Beispiel V. a. Pneumonie."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was bedeutet \"regelrecht\" im Befund?",
+  "back": "Normal, ohne krankhafte Abweichung."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was steht \"RR\" im Aufnahmebefund?",
+  "back": "Der Blutdruck, nach Riva-Rocci. Er wird in mmHg angegeben, zum Beispiel 130/80 mmHg."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was bedeuten \"AZ\" und \"EZ\"?",
+  "back": "Allgemeinzustand und Ernährungszustand."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Wie lautet die Bedeutung von \"p. o.\", \"i. v.\" und \"s. c.\"?",
+  "back": "Über den Mund, in die Vene, unter die Haut."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was bedeutet das Einnahmeschema \"1-0-1\"?",
+  "back": "Eine Einheit morgens, keine mittags, eine abends."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Wie lauten ungefähre Normwerte für Kalium im Blut?",
+  "back": "Etwa 3,5 bis 5,0 mmol/l. Darunter Hypokaliämie, darüber Hyperkaliämie."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Wie lauten ungefähre Normwerte für Natrium im Blut?",
+  "back": "Etwa 135 bis 145 mmol/l. Darunter Hyponatriämie, darüber Hypernatriämie."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was zeigt ein erhöhtes CRP an?",
+  "back": "Eine Entzündung oder Infektion. Der Normwert liegt meist unter 5 mg/l."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was ist eine Leukozytose?",
+  "back": "Eine Vermehrung der weißen Blutkörperchen, meist über 10 pro Nanoliter, zum Beispiel bei Infektionen."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was ist eine Anämie?",
+  "back": "Eine Blutarmut mit zu wenig roten Blutkörperchen oder zu wenig Hämoglobin."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was ist der HbA1c-Wert?",
+  "back": "Ein Langzeitwert des Blutzuckers, er spiegelt etwa die letzten acht bis zwölf Wochen wider."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Ab welchem Blutzuckerwert spricht man von einer Hypoglykämie?",
+  "back": "Bei Werten unter etwa 70 mg/dl."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was bedeutet Kreatinin im Labor?",
+  "back": "Ein Wert, der mit der Nierenfunktion zusammenhängt. Ist er erhöht, filtern die Nieren schlechter."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was ist ein Pleuraerguss?",
+  "back": "Eine Flüssigkeitsansammlung zwischen Lunge und Brustwand."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was ist eine Raumforderung?",
+  "back": "Ein neutraler Begriff für eine raumeinnehmende Struktur, deren Art noch nicht geklärt ist."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was bedeutet die Endung -ektomie?",
+  "back": "Operative Entfernung, zum Beispiel Appendektomie für die Entfernung des Blinddarms."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was bedeutet die Endung -itis?",
+  "back": "Entzündung, zum Beispiel Gastritis für eine Entzündung der Magenschleimhaut."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was ist ein Konsil?",
+  "back": "Die Hinzuziehung einer Fachärztin oder eines Facharztes eines anderen Fachgebiets zur Beurteilung."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was bedeutet \"Procedere\"?",
+  "back": "Das weitere geplante Vorgehen nach dem Aufenthalt."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was bedeutet Dysphagie im Gegensatz zu Dyspnoe?",
+  "back": "Dysphagie ist die Schluckstörung, Dyspnoe ist die Atemnot."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was bedeutet Kontraindikation?",
+  "back": "Eine Gegenanzeige: ein Grund, ein Medikament oder eine Maßnahme nicht anzuwenden."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was bedeutet Exazerbation?",
+  "back": "Die akute Verschlechterung einer chronischen Erkrankung, zum Beispiel einer COPD."
+ },
+ {
+  "domain": "arztbrief_befund",
+  "front": "Was misst die Ejektionsfraktion?",
+  "back": "Wie viel Prozent des Blutes bei jedem Herzschlag aus der linken Kammer gepumpt werden. Normal sind etwa 55 Prozent oder mehr."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was ist eine Checkliste?",
+  "back": "Eine Liste mit Arbeitsschritten oder Prüfpunkten, die nacheinander abgehakt werden."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was ist ein Pflegestandard?",
+  "back": "Eine verbindliche Beschreibung, wie eine Pflegemaßnahme fachlich richtig durchgeführt wird."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was bedeutet 1-0-1 im Medikamentenplan?",
+  "back": "Morgens eine Einheit, mittags keine, abends eine Einheit."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was bedeutet 1-1-1-0?",
+  "back": "Morgens, mittags und abends je eine Einheit, zur Nacht keine."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was bedeutet b. B.?",
+  "back": "Bei Bedarf, das Medikament wird nur bei bestimmten Beschwerden gegeben."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was bedeutet p. o.?",
+  "back": "Per os, also über den Mund."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was bedeutet i. v.?",
+  "back": "Intravenös, also in die Vene."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was misst die Braden-Skala?",
+  "back": "Das Risiko, einen Dekubitus zu entwickeln. Weniger Punkte bedeuten ein höheres Risiko."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was misst die Norton-Skala?",
+  "back": "Das Dekubitusrisiko anhand von Zustand, Bewusstsein, Aktivität, Beweglichkeit und Inkontinenz."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Wofür steht RR?",
+  "back": "Blutdruck nach Riva-Rocci, angegeben in mmHg."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Wofür steht BZ?",
+  "back": "Blutzucker, gemessen zum Beispiel in mg/dl oder mmol/l."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Wofür steht Temp.?",
+  "back": "Körpertemperatur, gemessen in Grad Celsius, zum Beispiel 37,2 °C."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was ist ein Trinkprotokoll?",
+  "back": "Ein Formular, in dem Datum, Uhrzeit und Menge der getrunkenen Flüssigkeit festgehalten werden."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was ist eine Bilanz?",
+  "back": "Der Vergleich von Flüssigkeitseinfuhr und Flüssigkeitsausfuhr in einem Zeitraum."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was ist ein Lagerungsplan?",
+  "back": "Ein Plan mit Zeit und Position für den Lagewechsel bei gefährdeten Patienten."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was ist ein Sturzprotokoll?",
+  "back": "Ein Bericht mit Zeit, Ort, Hergang und Verletzungen nach einem Sturz."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was bedeutet nüchtern?",
+  "back": "Auf leeren Magen, ohne Essen und gegebenenfalls ohne Trinken vor einem Eingriff."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was ist ein Anordnungsbogen?",
+  "back": "Ein Dokument, in dem Ärztinnen und Ärzte Maßnahmen, Medikamente und Dosierungen anordnen."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Was ist eine Einwilligung?",
+  "back": "Die Zustimmung des Patienten zu einer Maßnahme nach vorheriger Aufklärung."
+ },
+ {
+  "domain": "fachtexte_formulare",
+  "front": "Wie korrigiert man einen Eintrag richtig?",
+  "back": "Einmal durchstreichen, lesbar lassen, Datum und Handzeichen ergänzen."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Patella",
+  "back": "Die Kniescheibe. Sie ist ein Sesambein in der Sehne des Oberschenkelmuskels und schützt das Kniegelenk von vorn."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Klavikula und Skapula",
+  "back": "Klavikula heißt Schlüsselbein, Skapula heißt Schulterblatt. Beide gehören zum Schultergürtel."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Humerus",
+  "back": "Der Oberarmknochen. Er bildet mit dem Schulterblatt das Schultergelenk und mit Elle und Speiche das Ellenbogengelenk."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Tibia und Fibula",
+  "back": "Tibia ist das Schienbein und trägt das Körpergewicht. Fibula ist das schlankere Wadenbein."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "proximal und distal",
+  "back": "Proximal heißt näher am Rumpf, distal heißt weiter vom Rumpf entfernt. Beispiel: Die Hand liegt distal vom Ellenbogen."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "ventral und dorsal",
+  "back": "Ventral bedeutet zum Bauch hin, dorsal bedeutet zum Rücken hin."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "kranial und kaudal",
+  "back": "Kranial heißt zum Kopf hin, kaudal heißt zum Steißbein hin, also nach unten."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Sagittalebene",
+  "back": "Eine senkrechte Schnittebene von vorn nach hinten, die den Körper in eine rechte und eine linke Hälfte teilt."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Pharynx und Larynx",
+  "back": "Pharynx ist der Rachen, Larynx ist der Kehlkopf. Der Kehlkopf enthält die Stimmbänder."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Trachea",
+  "back": "Die Luftröhre. Sie teilt sich unten in die beiden Hauptbronchien."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Pleura",
+  "back": "Das Brustfell. Es überzieht die Lunge und kleidet den Brustkorb von innen aus."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Perikard und Myokard",
+  "back": "Das Perikard ist der Herzbeutel, das Myokard ist der Herzmuskel."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Arterie und Vene",
+  "back": "Arterien führen das Blut vom Herzen weg, Venen führen es zum Herzen hin. Das hat nichts mit dem Sauerstoffgehalt zu tun."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Kapillaren",
+  "back": "Haargefäße. In ihnen werden Sauerstoff, Nährstoffe und Abfallstoffe zwischen Blut und Gewebe ausgetauscht."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Milz",
+  "back": "Organ im linken Oberbauch. Sie baut alte rote Blutkörperchen ab und gehört zum Abwehrsystem."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Pankreas",
+  "back": "Die Bauchspeicheldrüse. Sie bildet Verdauungsenzyme und Hormone wie Insulin und Glukagon."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Cerebrum und Cerebellum",
+  "back": "Cerebrum ist das Großhirn, Cerebellum ist das Kleinhirn. Das Kleinhirn koordiniert Bewegung und Gleichgewicht."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Liquor",
+  "back": "Die Gehirn-Rückenmark-Flüssigkeit. Sie umgibt Gehirn und Rückenmark und schützt sie wie ein Polster."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Meningen",
+  "back": "Die Hirnhäute. Eine Entzündung davon heißt Meningitis."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Kornea",
+  "back": "Die Hornhaut des Auges. Sie liegt vorn und bricht das Licht."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Epidermis und Dermis",
+  "back": "Epidermis ist die Oberhaut, Dermis ist die Lederhaut mit Gefäßen und Nerven."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Talgdrüse und Schweißdrüse",
+  "back": "Talgdrüsen fetten Haut und Haare ein. Schweißdrüsen geben Schweiß ab und helfen bei der Kühlung des Körpers."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Rektum",
+  "back": "Der Mastdarm. Er ist das Endstück des Dickdarms vor dem After."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Appendix",
+  "back": "Der Wurmfortsatz am Blinddarm. Seine Entzündung wird im Alltag Blinddarmentzündung genannt."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Pylorus",
+  "back": "Der Magenausgang. Er ist der Schließmuskel zwischen Magen und Zwölffingerdarm."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Synovia",
+  "back": "Die Gelenkflüssigkeit. Sie schmiert das Gelenk und ernährt den Gelenkknorpel."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Kyphose, Lordose, Skoliose",
+  "back": "Kyphose ist eine Krümmung der Wirbelsäule nach hinten (Rundrücken), Lordose nach vorn, Skoliose eine seitliche Verbiegung."
+ },
+ {
+  "domain": "fachvokabular_koerper",
+  "front": "Diaphragma",
+  "back": "Das Zwerchfell. Es trennt Brust- und Bauchraum und ist der wichtigste Atemmuskel."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "-itis",
+  "back": "Endung für Entzündung. Beispiele: Bronchitis, Gastritis, Hepatitis."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "-ektomie",
+  "back": "Endung für operative Entfernung. Beispiel: Cholezystektomie, Entfernung der Gallenblase."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "-ose",
+  "back": "Endung für nicht entzündliche, oft chronische Veränderung. Beispiel: Arthrose."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Hypoglykämie",
+  "back": "Unterzuckerung mit niedrigem Blutzucker. Zeichen: Zittern, Schwitzen, Verwirrtheit."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Hyperglykämie",
+  "back": "Überzuckerung mit zu hohem Blutzucker, typisch bei Diabetes mellitus."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Hypertonie ab welchem Wert?",
+  "back": "In der Praxis wiederholt ab 140/90 mmHg."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Hypotonie",
+  "back": "Zu niedriger Blutdruck, mögliche Zeichen: Schwindel, Schwäche."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Tachykardie und Bradykardie",
+  "back": "Tachykardie: Puls über 100 pro Minute in Ruhe. Bradykardie: Puls unter 60 pro Minute."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Tachykardie",
+  "back": "Beschleunigter Herzschlag, beim Erwachsenen über 100 Schläge pro Minute in Ruhe."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Bradykardie",
+  "back": "Verlangsamter Herzschlag, beim Erwachsenen unter 60 Schläge pro Minute in Ruhe."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Hypertonie",
+  "back": "Zu hoher Blutdruck, der oft lange ohne Beschwerden bleibt."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Aspiration und Inspiration",
+  "back": "Aspiration: Eindringen von Fremdstoffen in die Atemwege. Inspiration: Einatmung."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Thrombose",
+  "back": "Blutgerinnsel in einem Gefäß, oft in der Beinvene."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Embolie",
+  "back": "Verschleppter Pfropf, der ein Gefäß an anderer Stelle verschließt, zum Beispiel Lungenembolie."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Fraktur",
+  "back": "Knochenbruch. Weitere Begriffe: Luxation (Ausrenkung), Distorsion (Verstauchung), Kontusion (Prellung)."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "FAST beim Schlaganfall",
+  "back": "Face, Arms, Speech, Time: Gesicht, Arme, Sprache prüfen und rasch den Notruf 112 wählen."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "COPD",
+  "back": "Chronisch obstruktive Lungenerkrankung, meist durch Rauchen, mit Husten, Auswurf und Atemnot."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Pneumonie",
+  "back": "Lungenentzündung mit Fieber, Husten und Atemnot, oft Rasselgeräusche beim Abhören."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "EKG",
+  "back": "Elektrokardiogramm, misst die elektrische Aktivität des Herzens."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Sonografie",
+  "back": "Ultraschalluntersuchung mit Schallwellen, ohne Strahlenbelastung."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "CT und MRT",
+  "back": "CT arbeitet mit Röntgenstrahlen, MRT mit Magnetfeld und Radiowellen."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Auskultation, Palpation, Perkussion, Inspektion",
+  "back": "Abhören, Abtasten, Beklopfen, Betrachten: die vier Techniken der körperlichen Untersuchung."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Metastase",
+  "back": "Tochtergeschwulst eines Tumors an anderer Stelle im Körper."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "benigne und maligne",
+  "back": "Benigne: gutartig. Maligne: bösartig, wächst zerstörend und kann streuen."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Primär-, Sekundär-, Tertiärprävention",
+  "back": "Primär: Vorbeugen, zum Beispiel Impfen. Sekundär: Früherkennung. Tertiär: Folgen mindern und Rückfälle vermeiden."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Chronisch und akut",
+  "back": "Chronisch: lang andauernd. Akut: plötzlich beginnend."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "Symptom und Befund",
+  "back": "Symptom: vom Patienten geschilderte Beschwerde. Befund: durch Untersuchung festgestellte Tatsache."
+ },
+ {
+  "domain": "fachvokabular_krankheit",
+  "front": "V. a. und Z. n. im Arztbrief",
+  "back": "V. a.: Verdacht auf. Z. n.: Zustand nach."
+ },
+ {
+  "domain": "medikamente",
+  "front": "p. o.",
+  "back": "Per os, also über den Mund eingenommen."
+ },
+ {
+  "domain": "medikamente",
+  "front": "s. c., i. m., i. v.",
+  "back": "s. c. heißt subkutan (unter die Haut), i. m. intramuskulär (in den Muskel), i. v. intravenös (in die Vene)."
+ },
+ {
+  "domain": "medikamente",
+  "front": "rektal",
+  "back": "Über den Enddarm, zum Beispiel als Zäpfchen. Es wird in Seitenlage eingeführt."
+ },
+ {
+  "domain": "medikamente",
+  "front": "topisch",
+  "back": "Äußerlich auf Haut oder Schleimhaut angewendet, zum Beispiel als Salbe oder Creme."
+ },
+ {
+  "domain": "medikamente",
+  "front": "transdermal",
+  "back": "Durch die Haut aufgenommen, zum Beispiel über ein Wirkstoffpflaster."
+ },
+ {
+  "domain": "medikamente",
+  "front": "inhalativ",
+  "back": "Über die Atemwege aufgenommen, zum Beispiel mit einem Dosieraerosol bei Asthma."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Dragee und Kapsel",
+  "back": "Das Dragee hat einen Zuckerüberzug, die Kapsel eine Hülle aus Gelatine. Beide schützen den Wirkstoff und erleichtern das Schlucken."
+ },
+ {
+  "domain": "medikamente",
+  "front": "magensaftresistent",
+  "back": "Die Tablette löst sich erst im Darm auf. Sie darf deshalb nicht zerkleinert werden."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Retardpräparat",
+  "back": "Ein Medikament mit verzögerter Wirkstofffreisetzung. Es wird meist nur einmal oder zweimal am Tag gegeben."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Ampulle",
+  "back": "Ein kleines Glasgefäß mit einer Injektionslösung. Es wird vor dem Aufziehen geöffnet."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Suspension",
+  "back": "Eine Flüssigkeit mit nicht gelöstem Wirkstoff. Sie muss vor der Entnahme geschüttelt werden."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Dosis und Einzeldosis",
+  "back": "Die Dosis ist die verordnete Wirkstoffmenge. Die Einzeldosis ist die Menge, die bei einer Gabe verabreicht wird."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Tagesdosis",
+  "back": "Die Gesamtmenge eines Wirkstoffs, die an einem Tag gegeben wird."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Was bedeutet Dauermedikation?",
+  "back": "Ein Medikament, das regelmäßig und langfristig nach festem Plan eingenommen wird."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Dauermedikation",
+  "back": "Medikamente, die regelmäßig über längere Zeit eingenommen werden, zum Beispiel bei Bluthochdruck."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Nebenwirkung",
+  "back": "Eine unerwünschte Wirkung eines Medikaments neben der gewünschten Hauptwirkung."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Gegenanzeige (Kontraindikation)",
+  "back": "Ein Umstand, bei dem ein Medikament nicht angewendet werden darf, zum Beispiel eine Allergie."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Wechselwirkung",
+  "back": "Die gegenseitige Beeinflussung von Medikamenten, aber auch von Medikamenten und Nahrung oder Getränken."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Wirkstoff und Handelsname",
+  "back": "Der Wirkstoff ist der arzneilich wirksame Stoff, der Handelsname der Name des Herstellers für das Produkt."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Betäubungsmittel (BtM)",
+  "back": "Stark wirksame Stoffe wie Morphin. Sie unterliegen dem Betäubungsmittelgesetz und werden gesondert gelagert und dokumentiert."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Antidot",
+  "back": "Ein Gegenmittel, das die Wirkung eines Medikaments oder Giftes aufhebt oder abschwächt."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Halbwertszeit",
+  "back": "Die Zeit, nach der die Hälfte eines Wirkstoffs im Körper abgebaut ist."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Adhärenz",
+  "back": "Das Ausmaß, in dem sich Patientinnen und Patienten an die vereinbarte Therapie halten, besonders an die Einnahme der Medikamente."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Umrechnung der Einheiten",
+  "back": "1 g = 1000 mg und 1 mg = 1000 µg. Eine Verwechslung führt zu tausendfachen Fehlern."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Verfallsdatum",
+  "back": "Bis zu diesem Datum garantiert der Hersteller die Qualität. Nach dem Öffnen gilt oft eine kürzere Haltbarkeit."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Lagerung im Kühlschrank",
+  "back": "Bestimmte Medikamente, etwa ungeöffnetes Insulin, werden bei 2 bis 8 Grad Celsius gelagert."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Generikum",
+  "back": "Ein Arzneimittel mit demselben Wirkstoff wie das Originalpräparat, aber meist günstiger."
+ },
+ {
+  "domain": "medikamente",
+  "front": "Dosierhilfe",
+  "back": "Messbecher, Dosierlöffel oder Spritze, die dem Präparat beiliegt und die genaue Menge abmisst."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Nennen Sie die fünf Momente der Händehygiene.",
+  "back": "Vor Patientenkontakt, vor aseptischer Tätigkeit, nach Kontakt mit Körperflüssigkeiten, nach Patientenkontakt, nach Kontakt mit der Patientenumgebung."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Wie lange wird Händedesinfektionsmittel in der Regel eingerieben?",
+  "back": "Etwa 30 Sekunden, bis die Hände trocken sind, oder nach Herstellerangabe."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was ist Desinfektion?",
+  "back": "Das Verringern der Keimzahl auf ein Maß, das keine Infektion mehr auslöst."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was ist Sterilisation?",
+  "back": "Das Abtöten oder Inaktivieren aller vermehrungsfähigen Mikroorganismen, auch Sporen."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was bedeutet MRSA?",
+  "back": "Methicillin-resistenter Staphylococcus aureus, ein Bakterium mit Resistenz gegen viele Antibiotika."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was ist Noro?",
+  "back": "Ein Virus, das Brechdurchfall auslöst und über Stuhl, Erbrochenes und Kontakt übertragen wird."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Welches Mittel wirkt bei Noroviren?",
+  "back": "Ein Desinfektionsmittel mit viruzider Wirkung."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was ist Kreuzkontamination?",
+  "back": "Die Übertragung von Keimen von einem Patienten oder Gegenstand auf einen anderen."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was ist eine Nadelstichverletzung?",
+  "back": "Eine Verletzung der Haut durch eine gebrauchte Nadel mit Risiko für Infektionen wie Hepatitis B, C und HIV."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was tun bei Nadelstichverletzung?",
+  "back": "Blutung fördern, spülen und desinfizieren, Betriebsarzt oder Durchgangsarzt aufsuchen und Unfall dokumentieren."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was gehört zur Schutzkleidung?",
+  "back": "Einmalhandschuhe, Schutzkittel, Mund-Nasen-Schutz und gegebenenfalls Schutzbrille oder FFP-Maske."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was bedeutet Isolierung?",
+  "back": "Die räumliche und organisatorische Trennung eines infektiösen Patienten, um Übertragungen zu verhindern."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was ist eine Umkehrisolierung?",
+  "back": "Der Schutz eines abwehrgeschwächten Patienten vor Keimen aus der Umgebung."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was ist die Einwirkzeit?",
+  "back": "Die Zeit, die ein Desinfektionsmittel braucht, um die gewünschte Wirkung zu erzielen."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was ist ein Nosokomialinfekt?",
+  "back": "Eine Infektion, die in Verbindung mit einem Aufenthalt oder einer Behandlung in einer Gesundheitseinrichtung erworben wurde."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was regelt das IfSG?",
+  "back": "Das Infektionsschutzgesetz regelt Verhütung, Meldung und Bekämpfung übertragbarer Krankheiten."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Wohin gehören gebrauchte Kanülen?",
+  "back": "In einen durchstichsicheren Abwurfbehälter, ohne Kappe zurückzustecken."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was ist eine Wischdesinfektion?",
+  "back": "Das Abwischen und Benetzen von Flächen mit Desinfektionsmittel unter Beachtung der Einwirkzeit."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was ist die Standardhygiene?",
+  "back": "Hygienemaßnahmen bei allen Patienten, unabhängig davon, ob eine Infektion bekannt ist."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was ist ein Hygieneplan?",
+  "back": "Ein verbindliches Dokument mit Regeln für Reinigung, Desinfektion und Infektionsschutz in der Einrichtung."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Was bedeutet aseptisch?",
+  "back": "Keimfrei oder keimarm arbeiten, zum Beispiel bei Verbandwechsel oder Katheteranlage."
+ },
+ {
+  "domain": "hygiene_infektion",
+  "front": "Welche Impfung empfiehlt man Personal mit Blutkontakt?",
+  "back": "Hepatitis B, nach Beratung durch den Betriebsarzt."
+ },
+ {
+  "domain": "notfall",
+  "front": "Welche Nummer gilt für den Rettungsdienst?",
+  "back": "112, europaweit für Notfälle."
+ },
+ {
+  "domain": "notfall",
+  "front": "Wofür stehen die fünf W beim Notruf?",
+  "back": "Wo, was, wie viele Betroffene, welche Verletzungen, warten auf Rückfragen."
+ },
+ {
+  "domain": "notfall",
+  "front": "Wie prüfen Sie die Atmung bei Bewusstlosigkeit?",
+  "back": "Kopf überstrecken, Kinn anheben, höchstens zehn Sekunden sehen, hören, fühlen."
+ },
+ {
+  "domain": "notfall",
+  "front": "Wie läuft die Reanimation Erwachsener ab?",
+  "back": "30 Kompressionen im Wechsel mit 2 Beatmungen."
+ },
+ {
+  "domain": "notfall",
+  "front": "Welche Kompressionsfrequenz gilt bei Erwachsenen?",
+  "back": "100 bis 120 pro Minute."
+ },
+ {
+  "domain": "notfall",
+  "front": "Wie tief drückt man bei Erwachsenen?",
+  "back": "Etwa 5 bis 6 Zentimeter."
+ },
+ {
+  "domain": "notfall",
+  "front": "Wo ist der Druckpunkt bei Erwachsenen?",
+  "back": "Mitte der Brust, untere Hälfte des Brustbeins."
+ },
+ {
+  "domain": "notfall",
+  "front": "Was macht man mit dem AED?",
+  "back": "Einschalten, Elektroden kleben, Sprachanweisungen folgen, bei Analyse und Schock nicht berühren."
+ },
+ {
+  "domain": "notfall",
+  "front": "Wann stabile Seitenlage?",
+  "back": "Bei Bewusstlosigkeit mit normaler Atmung."
+ },
+ {
+  "domain": "notfall",
+  "front": "Wofür steht FAST?",
+  "back": "Face, Arms, Speech, Time: Gesicht, Arme, Sprache, Zeit zum Notruf."
+ },
+ {
+  "domain": "notfall",
+  "front": "Typische Zeichen eines Herzinfarkts?",
+  "back": "Druckgefühl hinter dem Brustbein, Ausstrahlung in Arm, Kiefer oder Rücken, Kaltschweiß."
+ },
+ {
+  "domain": "notfall",
+  "front": "Wie lagert man bei Herzinfarkt?",
+  "back": "Oberkörper hoch, enge Kleidung öffnen, Notruf."
+ },
+ {
+  "domain": "notfall",
+  "front": "Erste Hilfe bei Anaphylaxie?",
+  "back": "112, Adrenalin-Autoinjektor seitlich in den Oberschenkel, beobachten."
+ },
+ {
+  "domain": "notfall",
+  "front": "Was gibt man bei Unterzuckerung eines wachen Diabetikers?",
+  "back": "Traubenzucker oder gesüßten Saft, danach Blutzucker messen."
+ },
+ {
+  "domain": "notfall",
+  "front": "Was gibt man bei bewusstlosen Diabetikern?",
+  "back": "Nichts in den Mund. Stabile Seitenlage und Notruf."
+ },
+ {
+  "domain": "notfall",
+  "front": "Erste Hilfe bei starker Blutung?",
+  "back": "Druckverband anlegen, Verletzten hinlegen, Notruf bei starker Blutung."
+ },
+ {
+  "domain": "notfall",
+  "front": "Erste Hilfe bei Verbrühung?",
+  "back": "Mit lauwarmem Wasser kühlen und keimfrei abdecken."
+ },
+ {
+  "domain": "notfall",
+  "front": "Was tun bei einem steckenden Fremdkörper?",
+  "back": "Nicht entfernen, polstern, fixieren, Notruf."
+ },
+ {
+  "domain": "notfall",
+  "front": "Was tun bei einem Krampfanfall?",
+  "back": "Gefahren entfernen, Kopf polstern, nichts in den Mund, Dauer notieren."
+ },
+ {
+  "domain": "notfall",
+  "front": "Wie lagert man bei Schock?",
+  "back": "Flach, Beine anheben, zudecken, Atmung und Puls überwachen, Notruf."
+ },
+ {
+  "domain": "notfall",
+  "front": "Was steht hinter ABCDE?",
+  "back": "Airway, Breathing, Circulation, Disability, Exposure."
+ },
+ {
+  "domain": "notfall",
+  "front": "Normale Atemfrequenz Erwachsener?",
+  "back": "Etwa 12 bis 20 Atemzüge pro Minute."
+ },
+ {
+  "domain": "notfall",
+  "front": "Was bedeutet Dyspnoe?",
+  "back": "Atemnot, erschwerte Atmung."
+ },
+ {
+  "domain": "notfall",
+  "front": "Was besagt § 323c StGB?",
+  "back": "Wer zumutbar helfen kann, muss helfen. Unterlassene Hilfeleistung ist strafbar."
+ },
+ {
+  "domain": "notfall",
+  "front": "Wie berechnet man den Schockindex?",
+  "back": "Herzfrequenz geteilt durch systolischen Blutdruck. Über 1 weist auf Schock hin."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Teilbelastung",
+  "back": "Das Bein darf nur mit einem festgelegten Gewicht belastet werden, zum Beispiel mit 20 kg."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Vollbelastung",
+  "back": "Das Bein darf mit dem ganzen Körpergewicht belastet werden."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Flexion und Extension",
+  "back": "Flexion ist die Beugung, Extension die Streckung eines Gelenks."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Abduktion und Adduktion",
+  "back": "Abduktion führt vom Körper weg, Adduktion zum Körper hin."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Supination und Pronation",
+  "back": "Supination: Handfläche zeigt nach oben. Pronation: Handfläche zeigt nach unten."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Aufgabe der Ergotherapie",
+  "back": "Alltagsfähigkeiten, Feinmotorik und Selbstständigkeit trainieren und Hilfsmittel erproben."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Aufgabe der Logopädie",
+  "back": "Behandlung von Sprach-, Sprech-, Stimm- und Schluckstörungen."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Aphasie",
+  "back": "Sprachstörung nach Hirnschädigung: Wörter finden oder verstehen fällt schwer."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Dysarthrie",
+  "back": "Undeutliches Sprechen durch gestörte Steuerung der Sprechmuskeln."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Schluckstörung (Dysphagie)",
+  "back": "Gefahr des Verschluckens (Aspiration). Behandlung unter anderem durch Logopädie."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Orthese und Prothese",
+  "back": "Orthese stützt ein vorhandenes Körperteil, Prothese ersetzt ein fehlendes."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Rollator",
+  "back": "Gehhilfe auf Rädern mit Bremsen, oft mit Sitzfläche."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Transfer",
+  "back": "Umsetzen eines Menschen, zum Beispiel vom Bett in den Rollstuhl."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Kinästhetik",
+  "back": "Pflegekonzept, das die Eigenbewegung des Patienten nutzt und fördert."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "SMART-Ziele",
+  "back": "Spezifisch, messbar, erreichbar, realistisch, terminiert."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Heilmittelverordnung",
+  "back": "Ärztliche Verordnung für Therapien wie Physiotherapie, Ergotherapie oder Logopädie."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Kontraktur",
+  "back": "Dauerhafte Verkürzung von Muskeln, Sehnen oder Gelenkkapseln mit eingeschränkter Beweglichkeit."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Spastik",
+  "back": "Erhöhte Muskelspannung nach Schädigung des Nervensystems."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "ADL",
+  "back": "Activities of Daily Living: Alltagsaktivitäten wie Waschen, Anziehen, Essen."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Barthel-Index",
+  "back": "Skala von 0 bis 100 Punkten für die Selbstständigkeit im Alltag."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "AHB",
+  "back": "Anschlussheilbehandlung: Reha direkt nach der Akutklinik."
+ },
+ {
+  "domain": "therapie_rehab",
+  "front": "Podologie",
+  "back": "Fußpflege und Fußbehandlung, besonders wichtig bei Diabetes."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "MT",
+  "back": "Medizinische Technologin oder Medizinischer Technologe, zum Beispiel für Labor (MT-L), Radiologie (MTR) oder Funktionsdiagnostik (MT-F)."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "MTR",
+  "back": "Medizinische Technologie für Radiologie: Röntgen, CT, MRT, Strahlentherapie und Nuklearmedizin."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "OTA",
+  "back": "Operationstechnische Assistenz: Instrumentieren, Sterilgut, Zählkontrolle und Organisation im OP."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "ATA",
+  "back": "Anästhesietechnische Assistenz: Vorbereitung und Unterstützung bei Narkosen sowie Überwachung."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "PTA",
+  "back": "Pharmazeutisch-technische Assistenz: Arbeit in der Apotheke, Abgabe, Beratung und Herstellung."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "Hämolyse",
+  "back": "Zerstörung roter Blutkörperchen in der Probe, wodurch Laborwerte verfälscht sein können."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "Gram-Färbung",
+  "back": "Färbemethode zur Einteilung von Bakterien in grampositiv und gramnegativ."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "Zentrifuge",
+  "back": "Gerät, das Blutbestandteile durch schnelle Drehung trennt."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "ALARA",
+  "back": "As low as reasonably achievable: Strahlendosis so niedrig wie vernünftigerweise erreichbar."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "Sievert",
+  "back": "Einheit der effektiven Strahlendosis (Sv)."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "Streustrahlung",
+  "back": "Strahlung, die vom Körper abgelenkt wird und Personal wie Patienten zusätzlich belastet."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "Kontrastmittel",
+  "back": "Substanz, die Strukturen im Bild besser sichtbar macht. Vorher Allergien und Nierenfunktion prüfen."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "Zählkontrolle",
+  "back": "Vor und nach der Operation werden Tupfer, Nadeln und Instrumente gezählt."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "Sterilgut",
+  "back": "Steril verpacktes Material mit Verfalldatum. Nach Ablauf darf es nicht verwendet werden."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "Team-Time-out",
+  "back": "Kurze Sicherheitspause vor dem Eingriff: Patient, Eingriff, Seite und Allergien prüfen."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "Intubation",
+  "back": "Einführen eines Beatmungsschlauchs in die Luftröhre."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "Kapnografie",
+  "back": "Messung des Kohlendioxids in der Atemluft, wichtig bei Narkose."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "aut idem",
+  "back": "Die Apotheke darf ein wirkstoffgleiches Präparat abgeben."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "SSW",
+  "back": "Schwangerschaftswoche: gezählt ab dem ersten Tag der letzten Regel. Normaldauer etwa 40 Wochen."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "APGAR-Score",
+  "back": "Zustandsbeurteilung des Neugeborenen nach 1, 5 und 10 Minuten, Höchstwert 10."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "CTG",
+  "back": "Kardiotokogramm: Aufzeichnung der Herzfrequenz des Kindes und der Wehen."
+ },
+ {
+  "domain": "technische_berufe",
+  "front": "Rettungskette",
+  "back": "Notruf, Erste Hilfe, Rettungsdienst, Klinik: Glieder, die zusammen das Überleben sichern."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Welcher Paragraf des Strafgesetzbuchs regelt die Schweigepflicht?",
+  "back": "§ 203 StGB: Verletzung von Privatgeheimnissen."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Gilt die Schweigepflicht auch nach dem Tod des Patienten?",
+  "back": "Ja, sie besteht über den Tod hinaus."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Wer darf von der Schweigepflicht entbinden?",
+  "back": "Die Patientin oder der Patient selbst."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Was ist ein rechtfertigender Notstand (§ 34 StGB)?",
+  "back": "Eine nicht anders abwendbare Gefahr für ein höheres Rechtsgut erlaubt ausnahmsweise eine Offenbarung."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Welche Daten gelten nach der DSGVO als besondere Kategorie?",
+  "back": "Unter anderem Gesundheitsdaten (Art. 9 DSGVO)."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Was regelt § 630a BGB?",
+  "back": "Den Behandlungsvertrag zwischen Behandelnden und Patient."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Was regelt § 630d BGB?",
+  "back": "Die Einwilligung in die medizinische Maßnahme, auch den jederzeit möglichen Widerruf."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Was regelt § 630e BGB?",
+  "back": "Die Aufklärungspflichten: verständlich, rechtzeitig und durch eine Person mit nötiger Ausbildung."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Was regelt § 630f BGB?",
+  "back": "Die Dokumentation der Behandlung und die Aufbewahrung der Akte zehn Jahre nach Abschluss."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Was regelt § 630g BGB?",
+  "back": "Das Recht des Patienten, die Patientenakte einzusehen und Abschriften zu erhalten."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Wie darf eine Dokumentation berichtigt werden?",
+  "back": "Der ursprüngliche Inhalt muss erkennbar bleiben, Änderung mit Datum und Handzeichen."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Was ist ein mutmaßlicher Wille?",
+  "back": "Der Wille, den der Patient bei vernünftiger Betrachtung seiner Wünsche und Werte wahrscheinlich hätte."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Wer ordnet die rechtliche Betreuung an?",
+  "back": "Das Betreuungsgericht beim Amtsgericht."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Sind Betreute entmündigt?",
+  "back": "Nein. Die Entmündigung wurde abgeschafft, Betreute bleiben grundsätzlich geschäftsfähig."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Welche Paragrafen regeln das Betreuungsrecht seit 2023?",
+  "back": "§§ 1814 ff. BGB."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Was ist eine Betreuung im rechtlichen Sinn?",
+  "back": "Eine vom Gericht bestellte Person unterstützt jemanden, der seine Angelegenheiten nicht allein regeln kann."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Welche Form braucht eine Patientenverfügung?",
+  "back": "Die Schriftform (§ 1827 BGB). Sie kann jederzeit formlos widerrufen werden."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Was regelt § 1358 BGB?",
+  "back": "Das Notvertretungsrecht der Ehegatten in der Gesundheitssorge, begrenzt auf sechs Monate."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Wann sind freiheitsentziehende Maßnahmen zulässig?",
+  "back": "Bei wirksamer Einwilligung oder mit gerichtlicher Genehmigung, im Notfall mit unverzüglicher Nachholung."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Was regelt das BayPsychKHG?",
+  "back": "Hilfen und Unterbringung bei psychischen Erkrankungen mit erheblicher Gefährdung in Bayern."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Welches Gesetz schützt die Berufsbezeichnung Pflegefachfrau und Pflegefachmann?",
+  "back": "Das Pflegeberufegesetz (PflBG)."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Was ist unterlassene Hilfeleistung?",
+  "back": "Das Nichthelfen bei Unglücksfällen trotz Erforderlichkeit und Zumutbarkeit, strafbar nach § 323c StGB."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Was bedeutet Remonstrationspflicht?",
+  "back": "Die Pflicht, bei Zweifeln an einer Anordnung die Bedenken zu äußern, bevor man sie ausführt."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Wer führt die Fachsprachenprüfung der Gesundheitsfachberufe in Bayern durch?",
+  "back": "Das Landesamt für Pflege (LfP)."
+ },
+ {
+  "domain": "recht_bayern",
+  "front": "Was regelt Art. 15 DSGVO?",
+  "back": "Das Auskunftsrecht: Betroffene können erfahren, welche personenbezogenen Daten über sie gespeichert sind."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Wie lang ist die tägliche Höchstarbeitszeit im Regelfall nach dem ArbZG?",
+  "back": "Acht Stunden, verlängerbar auf zehn Stunden bei Ausgleich."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Wie lang ist die Mindestruhezeit nach dem Dienst?",
+  "back": "Elf Stunden ununterbrochen."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Mindestpause bei mehr als sechs bis neun Stunden Arbeit?",
+  "back": "30 Minuten."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Mindestpause bei mehr als neun Stunden Arbeit?",
+  "back": "45 Minuten."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Was ist ein Frühdienst?",
+  "back": "Eine Schicht am frühen Morgen, zum Beispiel von 6 bis 14 Uhr."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Was ist ein Spätdienst?",
+  "back": "Eine Schicht am Nachmittag und Abend, zum Beispiel von 13 bis 21 Uhr."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Was ist ein Nachtdienst?",
+  "back": "Eine Schicht am Abend und in der Nacht bis zum nächsten Morgen."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Was ist eine Überstunde?",
+  "back": "Arbeitszeit über der vereinbarten Arbeitszeit."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Was ist ein Ersatzruhetag?",
+  "back": "Ein freier Tag als Ausgleich für Arbeit an einem Sonn- oder Feiertag."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Was bedeutet CIRS?",
+  "back": "Critical Incident Reporting System, ein Meldesystem für kritische Ereignisse und Beinahe-Fehler."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Was ist ein Beinahe-Fehler?",
+  "back": "Ein Fehler, der fast passiert wäre, aber keinen Schaden verursacht hat."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Was kennzeichnet eine gute Fehlerkultur?",
+  "back": "Fehler werden offen besprochen, ohne Schuldzuweisung, um daraus zu lernen."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Was ist ein ethisches Dilemma?",
+  "back": "Eine Situation, in der zwei gleichwertige Werte gegeneinander stehen."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Was bedeutet Autonomie in der Pflege?",
+  "back": "Das Recht des Patienten, selbst über seine Behandlung zu entscheiden."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Was bedeutet Delegation?",
+  "back": "Die Übertragung einer Aufgabe an eine dafür qualifizierte Person."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Was ist Burnout?",
+  "back": "Ein Zustand anhaltender emotionaler Erschöpfung durch dauerhafte Überlastung."
+ },
+ {
+  "domain": "arbeitsalltag_organisation",
+  "front": "Nennen Sie zwei Maßnahmen der Selbstfürsorge im Schichtdienst.",
+  "back": "Pausen einhalten und ausreichend schlafen; auch regelmäßige Mahlzeiten und Bewegung helfen."
+ }
+]
